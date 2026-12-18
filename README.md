@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.5.19** — 2026-12-17
+  - CLI Assistant now talks to KVRNL's own servers at kvrnl.io for license checks, bug reports and usage stats. Nothing changes for you, and your key keeps working.
+
 **v2.5.18** — 2026-09-26
   - New Share Usage Stats switch in Settings > General. CLI Assistant can now tell KVRNL which features you use, plus basic PC details like your Windows version, screen and graphics card, to help us improve the app. It never includes your prompts, messages, files or project names. It's on by default, and when you switch it off nothing more is sent.
 
@@ -90,10 +93,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Fixed one session's popup being killed by another. With two Claude sessions open, a question from one could close the other's popup mid-display, and that session would move on as if you'd never answered.
   - Fixed popups failing to appear when the message started with a dash — for example a bulleted list of options, or a message beginning with a negative number.
   - The native crash log now follows your chosen data folder like everything else, so it's included when you send diagnostics.
-
-**v2.5.14** — 2026-08-18
-  - Downloads and automatic updates now come straight from KVRNL's own servers instead of a third-party host. Updates are quicker and more reliable, and nothing inside the app itself has changed.
-  - If you installed this app before today, please download it once more from kvrnl.io. Older copies still look for updates at the old location and can't carry themselves across the move — this one time has to be done by hand.
 
 Full history → **[kvrnl.io/changelog/cli-assistant](https://kvrnl.io/changelog/cli-assistant/)**
 
