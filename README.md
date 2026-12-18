@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.5.21** — 2026-12-18
+  - The Start with Windows switch in Settings now always shows whether CLI Assistant will really start when you sign in, including when it was turned on during install or switched off in Windows' own Startup apps list.
+
 **v2.5.20** — 2026-12-17
   - If KVRNL shuts down a license or a PC for misuse and orders its apps removed, CLI Assistant now shows a notice and uninstalls itself from that PC. Your own files, notes, backups and projects are never touched.
 
@@ -85,11 +88,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Your key fills itself in: copy it on kvrnl.io and it's already waiting when you switch back, or use the new Paste button. Activating no longer freezes the window, and every error tells you exactly what to do next.
   - Popups, the Claude Code connection and the floating widget now follow your license too, so everything switches on together once CLI Assistant is activated.
   - A momentary problem on our license server can no longer be mistaken for an invalid key.
-
-**v2.5.16** — 2026-09-25
-  - Clicking the tray icon now opens a mini control center: your status at a glance, your live sessions, anything waiting on you, quick switches for the floating widget, sounds and Autopilot, plus New Session, Control Panel, Settings and Exit. Left-click and right-click both open it; double-click still opens the full window.
-  - You can pin the control center anywhere on your screen. Drag it by its top bar and let go, or click the pin icon. A pinned panel stays on top and keeps its spot through restarts and updates until you unpin it.
-  - Fixed the header getting stuck on "Updating to..." after an update that didn't finish.
 
 Full history → **[kvrnl.io/changelog/cli-assistant](https://kvrnl.io/changelog/cli-assistant/)**
 
