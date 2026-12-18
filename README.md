@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.5.20** — 2026-12-17
+  - If KVRNL shuts down a license or a PC for misuse and orders its apps removed, CLI Assistant now shows a notice and uninstalls itself from that PC. Your own files, notes, backups and projects are never touched.
+
 **v2.5.19** — 2026-12-17
   - CLI Assistant now talks to KVRNL's own servers at kvrnl.io for license checks, bug reports and usage stats. Nothing changes for you, and your key keeps working.
 
@@ -87,12 +90,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Clicking the tray icon now opens a mini control center: your status at a glance, your live sessions, anything waiting on you, quick switches for the floating widget, sounds and Autopilot, plus New Session, Control Panel, Settings and Exit. Left-click and right-click both open it; double-click still opens the full window.
   - You can pin the control center anywhere on your screen. Drag it by its top bar and let go, or click the pin icon. A pinned panel stays on top and keeps its spot through restarts and updates until you unpin it.
   - Fixed the header getting stuck on "Updating to..." after an update that didn't finish.
-
-**v2.5.15** — 2026-09-05
-  - Short questions from Claude now trigger a popup. Quick confirmations like "Should I proceed?" or "Go ahead?" were being ignored because they were under a 30-character minimum, so you could be left waiting at the terminal without knowing Claude had asked something.
-  - Fixed one session's popup being killed by another. With two Claude sessions open, a question from one could close the other's popup mid-display, and that session would move on as if you'd never answered.
-  - Fixed popups failing to appear when the message started with a dash — for example a bulleted list of options, or a message beginning with a negative number.
-  - The native crash log now follows your chosen data folder like everything else, so it's included when you send diagnostics.
 
 Full history → **[kvrnl.io/changelog/cli-assistant](https://kvrnl.io/changelog/cli-assistant/)**
 
