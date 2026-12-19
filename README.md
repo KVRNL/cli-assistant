@@ -71,6 +71,12 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.5.22** — 2026-12-18
+  - CLI Assistant has a new look that matches the other KVRNL apps: new fonts, icons, buttons and switches. All your settings are kept.
+  - About now shows update progress, what's new and your license details, and Support has a simpler report form that can include a picture of the app.
+  - If something goes wrong while CLI Assistant starts, it now stays in the tray and keeps checking for a fix.
+  - The custom colour boxes in Settings are gone, because every KVRNL app now shares one look.
+
 **v2.5.21** — 2026-12-18
   - The Start with Windows switch in Settings now always shows whether CLI Assistant will really start when you sign in, including when it was turned on during install or switched off in Windows' own Startup apps list.
 
@@ -82,12 +88,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 **v2.5.18** — 2026-09-26
   - New Share Usage Stats switch in Settings > General. CLI Assistant can now tell KVRNL which features you use, plus basic PC details like your Windows version, screen and graphics card, to help us improve the app. It never includes your prompts, messages, files or project names. It's on by default, and when you switch it off nothing more is sent.
-
-**v2.5.17** — 2026-09-25
-  - Redesigned the activation window. It now walks you through getting your free key step by step (create a free KVRNL account, get CLI Assistant, paste your key), with a button for each step.
-  - Your key fills itself in: copy it on kvrnl.io and it's already waiting when you switch back, or use the new Paste button. Activating no longer freezes the window, and every error tells you exactly what to do next.
-  - Popups, the Claude Code connection and the floating widget now follow your license too, so everything switches on together once CLI Assistant is activated.
-  - A momentary problem on our license server can no longer be mistaken for an invalid key.
 
 Full history → **[kvrnl.io/changelog/cli-assistant](https://kvrnl.io/changelog/cli-assistant/)**
 
